@@ -18,7 +18,7 @@ Qué camión te lleva, dónde tomarlo, dónde bajarte, cada cuánto pasa y si ho
 <!-- PENDIENTE (Uptodown): cambiar este botón por el enlace real -->
 [![Descargar en Uptodown](https://img.shields.io/badge/Descargar-Uptodown-1B9AF7?style=for-the-badge&logo=android&logoColor=white)](https://camiones-dolores.uptodown.com/android)
 [![Descargar en itch.io](https://img.shields.io/badge/Descargar-itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://omar-mendez.itch.io/ruta-dh)
-[![GitHub Releases](https://img.shields.io/badge/GitHub-Releases-24292F?style=for-the-badge&logo=github&logoColor=white)](../../releases/latest)
+[![GitHub Releases](https://img.shields.io/badge/GitHub-Releases-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/OmarMendez69/app_buses/releases/latest)
 
 [![Video de navegación](https://img.shields.io/badge/Video-Navegaci%C3%B3n-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=P3-__Ilz4bk)
 [![Manual de usuario](https://img.shields.io/badge/Manual-de%20usuario-E53935?style=for-the-badge&logo=readthedocs&logoColor=white)](#manual-de-usuario)
@@ -95,15 +95,24 @@ Clic en cualquier imagen para abrir el video en YouTube.
 
 ## Descarga
 
+<div align="center">
+
+[![Descargar APK arm64](https://img.shields.io/badge/Descargar%20APK-arm64%20%C2%B7%2021.5%20MB-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/OmarMendez69/app_buses/releases/latest/download/camiones-dolores-arm64.apk)
+[![Descargar APK universal](https://img.shields.io/badge/Descargar%20APK-universal%20%C2%B7%2060.5%20MB-24292F?style=for-the-badge&logo=android&logoColor=white)](https://github.com/OmarMendez69/app_buses/releases/latest/download/camiones-dolores-universal.apk)
+
+<sub>Descarga directa de la última versión publicada en GitHub Releases.</sub>
+
+</div>
+
 | Canal | Tipo | Enlace | Estado |
 | --- | --- | --- | --- |
+| **GitHub Releases** | Repositorio del código | [Versión 1.0.0](https://github.com/OmarMendez69/app_buses/releases/latest) | Publicada |
 | **Uptodown** | Tienda independiente | <!-- PENDIENTE (Uptodown) --> [camiones-dolores.uptodown.com](https://camiones-dolores.uptodown.com/android) | Publicada |
 | **itch.io** | Plataforma independiente | [omar-mendez.itch.io/ruta-dh](https://omar-mendez.itch.io/ruta-dh) | Publicada |
-| **GitHub Releases** | Repositorio del código | [Última versión](../../releases/latest) | Publicada |
 
-**Qué APK elegir:** `app-arm64-v8a-release.apk` (21.5 MB) sirve para casi cualquier teléfono de los últimos años. Si no instala, usa el universal (60.5 MB).
+**Qué APK elegir:** el **arm64** sirve para casi cualquier teléfono de los últimos años. Si no se instala, usa el **universal**.
 
-**Verificar que el APK es original:** está firmado con un keystore propio. Compara el SHA-256 del certificado con el publicado en la [ficha de distribución](docs/DISTRIBUCION.md#3-firma-digital-keystore).
+**Verificar que el APK es original:** está firmado con un keystore propio. Compara el SHA-256 del certificado con el publicado en la [ficha de distribución](docs/DISTRIBUCION.md#3-firma-digital-keystore) o en las notas de la versión.
 
 ---
 
@@ -175,7 +184,7 @@ La app tiene tres perfiles, cada uno con su propia pantalla principal.
 
 ### Instalación
 
-1. Descarga el APK desde [Uptodown](https://camiones-dolores.uptodown.com/android) o [itch.io](https://omar-mendez.itch.io/ruta-dh).
+1. Descarga el APK desde [GitHub Releases](https://github.com/OmarMendez69/app_buses/releases/latest), [Uptodown](https://camiones-dolores.uptodown.com/android) o [itch.io](https://omar-mendez.itch.io/ruta-dh).
 2. Ábrelo en el teléfono. Si Android lo pide, permite **instalar apps de orígenes desconocidos**.
 3. Si aparece Play Protect, toca **Más detalles** y luego **Instalar de todos modos**. Aparece porque la app no viene de Play Store.
 4. Al abrir la app por primera vez descarga las rutas. Después funciona aunque no tengas internet.
