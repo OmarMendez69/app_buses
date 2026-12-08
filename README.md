@@ -112,7 +112,7 @@ Clic en cualquier imagen para abrir el video en YouTube.
 
 <table>
 <tr>
-<td align="center"><img src="docs/capturas/01-inicio.jpg" width="200" alt="Inicio con mapa"/><br/><sub>Inicio con mapa</sub></td>
+<td align="center"><img src="docs/capturas/01-Inicio.jpg" width="200" alt="Inicio con mapa"/><br/><sub>Inicio con mapa</sub></td>
 <td align="center"><img src="docs/capturas/02-ruta.jpg" width="200" alt="Detalle de ruta"/><br/><sub>Detalle de ruta</sub></td>
 <td align="center"><img src="docs/capturas/03-planificador.png" width="200" alt="Planificador"/><br/><sub>Planificador</sub></td>
 </tr>
