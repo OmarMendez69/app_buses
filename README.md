@@ -22,8 +22,7 @@ Qué camión te lleva, dónde tomarlo, dónde bajarte, cada cuánto pasa y si ho
 
 [![Video de navegación](https://img.shields.io/badge/Video-Navegaci%C3%B3n-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=P3-__Ilz4bk)
 [![Manual de usuario](https://img.shields.io/badge/Manual-de%20usuario-E53935?style=for-the-badge&logo=readthedocs&logoColor=white)](#manual-de-usuario)
-<!-- PENDIENTE (encuesta): cambiar este botón por el enlace real -->
-[![Encuesta](https://img.shields.io/badge/Encuesta-resultados-6E40C9?style=for-the-badge&logo=microsoftforms&logoColor=white)](https://forms.office.com/ENLACE_RESULTADOS)
+[![Encuesta](https://img.shields.io/badge/Encuesta-resultados-6E40C9?style=for-the-badge&logo=googleforms&logoColor=white)](https://docs.google.com/forms/d/e/1FAIpQLScPAy57eVhZYtUn7WI0fzV48Vqq43Uw4g1pfQoTxPaA8a6ncQ/viewanalytics)
 
 </div>
 
@@ -330,13 +329,12 @@ Carta firmada por el cliente donde confirma que recibió y usó la aplicación.
 
 ### Encuesta de satisfacción
 
-Encuesta aplicada a usuarios de la app. El enlace de resultados da acceso a las respuestas y a las gráficas de análisis.
+Encuesta de usabilidad aplicada a usuarios de la app. El enlace de resultados muestra el resumen de respuestas y las gráficas de análisis. El profesor tiene acceso de editor con su cuenta institucional para consultar todas las respuestas.
 
 <div align="center">
 
-<!-- PENDIENTE (encuesta): cambiar los dos enlaces -->
-[![Responder la encuesta](https://img.shields.io/badge/Responder-encuesta-6E40C9?style=for-the-badge&logo=microsoftforms&logoColor=white)](https://forms.office.com/ENLACE_RESPONDER)
-[![Ver resultados](https://img.shields.io/badge/Ver-resultados%20y%20an%C3%A1lisis-6E40C9?style=for-the-badge&logo=microsoftforms&logoColor=white)](https://forms.office.com/ENLACE_RESULTADOS)
+[![Responder la encuesta](https://img.shields.io/badge/Responder-encuesta-6E40C9?style=for-the-badge&logo=googleforms&logoColor=white)](https://docs.google.com/forms/d/e/1FAIpQLScPAy57eVhZYtUn7WI0fzV48Vqq43Uw4g1pfQoTxPaA8a6ncQ/viewform)
+[![Ver resultados](https://img.shields.io/badge/Ver-resultados%20y%20an%C3%A1lisis-6E40C9?style=for-the-badge&logo=googleforms&logoColor=white)](https://docs.google.com/forms/d/e/1FAIpQLScPAy57eVhZYtUn7WI0fzV48Vqq43Uw4g1pfQoTxPaA8a6ncQ/viewanalytics)
 
 </div>
 
