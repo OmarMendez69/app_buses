@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#EF5350"/><stop offset="1" stop-color="#C62828"/></linearGradient></defs>
+  <rect width="1024" height="1024" rx="224" fill="url(#g)"/>
+  <!-- espejos -->
+  <rect x="282" y="372" width="44" height="96" rx="18" fill="#FFFFFF"/>
+  <rect x="698" y="372" width="44" height="96" rx="18" fill="#FFFFFF"/>
+  <!-- llantas -->
+  <rect x="356" y="720" width="84" height="86" rx="24" fill="#1A1A1A"/>
+  <rect x="584" y="720" width="84" height="86" rx="24" fill="#1A1A1A"/>
+  <!-- carrocería -->
+  <rect x="318" y="236" width="388" height="522" rx="78" fill="#FFFFFF"/>
+  <!-- letrero de ruta -->
+  <rect x="366" y="274" width="292" height="62" rx="18" fill="#1A1A1A"/>
+  <rect x="388" y="293" width="168" height="24" rx="12" fill="#FFB300"/>
+  <circle cx="618" cy="305" r="14" fill="#FFB300"/>
+  <!-- parabrisas -->
+  <rect x="354" y="362" width="316" height="206" rx="34" fill="#B71C1C"/>
+  <path d="M 380 548 L 470 380 L 530 380 L 440 548 Z" fill="#FFFFFF" fill-opacity="0.16"/>
+  <!-- faros y parrilla -->
+  <circle cx="404" cy="650" r="32" fill="#FFB300"/>
+  <circle cx="620" cy="650" r="32" fill="#FFB300"/>
+  <rect x="466" y="634" width="92" height="32" rx="12" fill="#D9D9D9"/>
+</svg>
