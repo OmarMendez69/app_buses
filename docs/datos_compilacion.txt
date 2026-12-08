@@ -1,0 +1,43 @@
+﻿Camiones Dolores - datos de compilación
+Fecha de compilación: 2026-12-05 16:26
+
+app-arm64-v8a-release.apk: 21.5 MB
+  SHA-256: 066979C58A9894A0413EE7BE7B80F86381B2429C0082EA86F5A3214AC9883E62
+app-release.apk: 60.5 MB
+  SHA-256: A23696B396892031227B6298AE3B9CB8A6129CC6100922769C0B00549C1DEBE9
+
+--- Certificado de firma (apksigner) ---
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Jesus Omar Mendez Enriquez, OU=TSU Desarrollo de Software Multiplataforma, O=UTNG, L=Dolores Hidalgo, ST=Guanajuato, C=MX
+Signer #1 certificate SHA-256 digest: 6855dd0881e865aa467b18e7f7b2fef9b33492abeb3e57a73b9c48d442b25b87
+Signer #1 certificate SHA-1 digest: 381519195136ad441bff4109322d818ef067f5c0
+Signer #1 certificate MD5 digest: 3adee8511799209593d7d3bbd5a0c62c
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 520d48996faec9450434ab3c8e8efdb4428ca1cb28efc4fd414f3a2070fc9c02
+Signer #1 public key SHA-1 digest: af6fe6bb4e9c4b81a11fc6033bc27024fc8d46cc
+Signer #1 public key MD5 digest: 96d9b379c6d385468eb54ad29e4e7a74
+
+--- Paquete, versiones y permisos ---
+package: name='mx.dolores.camiones' versionCode='2001' versionName='1.0.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+sdkVersion:'24'
+targetSdkVersion:'36'
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='android.permission.ACCESS_FINE_LOCATION'
+uses-permission: name='android.permission.ACCESS_COARSE_LOCATION'
+uses-permission: name='android.permission.FOREGROUND_SERVICE'
+uses-permission: name='android.permission.FOREGROUND_SERVICE_LOCATION'
+uses-permission: name='android.permission.WAKE_LOCK'
+uses-permission: name='android.permission.POST_NOTIFICATIONS'
+uses-permission: name='android.permission.VIBRATE'
+uses-permission: name='android.permission.RECEIVE_BOOT_COMPLETED'
+uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+uses-permission: name='com.google.android.c2dm.permission.RECEIVE'
+uses-permission: name='mx.dolores.camiones.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
