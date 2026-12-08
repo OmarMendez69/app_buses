@@ -21,6 +21,7 @@ Qué camión te lleva, dónde tomarlo, dónde bajarte, cada cuánto pasa y si ho
 [![GitHub Releases](https://img.shields.io/badge/GitHub-Releases-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/OmarMendez69/app_buses/releases/latest)
 
 [![Video de navegación](https://img.shields.io/badge/Video-Navegaci%C3%B3n-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=P3-__Ilz4bk)
+[![Video del código](https://img.shields.io/badge/Video-C%C3%B3digo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=mJoAcglz0Q4)
 [![Manual de usuario](https://img.shields.io/badge/Manual-de%20usuario-E53935?style=for-the-badge&logo=readthedocs&logoColor=white)](#manual-de-usuario)
 [![Encuesta](https://img.shields.io/badge/Encuesta-resultados-6E40C9?style=for-the-badge&logo=googleforms&logoColor=white)](https://docs.google.com/forms/d/e/1FAIpQLScPAy57eVhZYtUn7WI0fzV48Vqq43Uw4g1pfQoTxPaA8a6ncQ/viewanalytics)
 
@@ -83,8 +84,7 @@ Clic en cualquier imagen para abrir el video en YouTube.
 <br/><sub>El cliente usa la app y da su opinión.</sub>
 </td>
 <td align="center" width="33%">
-<!-- PENDIENTE (video código): cambiar href e imagen por el video real -->
-<a href="https://www.youtube.com/watch?v=ID_VIDEO_CODIGO"><img src="docs/img/video_codigo.png" alt="Video de explicación del código"/></a>
+<a href="https://www.youtube.com/watch?v=mJoAcglz0Q4"><img src="https://img.youtube.com/vi/mJoAcglz0Q4/hqdefault.jpg" alt="Video de explicación del código"/></a>
 <br/><b>Explicación del código</b>
 <br/><sub>Recorrido por la arquitectura y el código en Visual Studio Code.</sub>
 </td>
@@ -421,10 +421,9 @@ Para firmarlo se necesita `android/key.properties` con los datos del keystore. E
 
 <div align="center">
 
-<!-- PENDIENTE (video código): cambiar href e imagen. Imagen: https://img.youtube.com/vi/ID_DEL_VIDEO/hqdefault.jpg -->
-<a href="https://www.youtube.com/watch?v=ID_VIDEO_CODIGO"><img src="docs/img/video_codigo.png" width="560" alt="Video de explicación del código"/></a>
+<a href="https://www.youtube.com/watch?v=mJoAcglz0Q4"><img src="https://img.youtube.com/vi/mJoAcglz0Q4/hqdefault.jpg" width="560" alt="Video de explicación del código"/></a>
 
-[![Ver en YouTube](https://img.shields.io/badge/Ver%20en-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=ID_VIDEO_CODIGO)
+[![Ver en YouTube](https://img.shields.io/badge/Ver%20en-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=mJoAcglz0Q4)
 
 </div>
 
